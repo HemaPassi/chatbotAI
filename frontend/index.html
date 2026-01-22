@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>ChatOMR</title>
+  </head>
+  <body class="bg-neutral-900 text-white overflow-x-hidden">
+    <div class="container mx-auto max-w-3xl pb-50 px-2" id="chat-container">
+      <h1 class="text-3xl font-bold underline">Hello world!</h1>
+      <!-- user message -->
+      <!-- <div class="my-6 bg-neutral-900 p-3 rounded-xl ml-auto max-w-fit">
+        Hi, how are you
+      </div> -->
+      <!-- assistant message -->
+      <!-- <div class="max-w-fit">I am fine, how are you?</div> -->
+    </div>
+
+    <div
+      class="fixed inset-x-0 bottom-0 flex item-center justify-center bg-neutral-900"
+    >
+      <div class="bg-neutral-800 p-2 rounded-3xl w-full max-width-3xl mb-5">
+        <textarea
+          class="w-full resize-none outline-0 p-4"
+          rows="2"
+          id="input"
+        ></textarea>
+        <div class="flex justify-end items-center">
+          <button
+            id="ask"
+            class="bg-white px-4 py-1 text-block rounded-full cursor-pointer hover:bg-gray-300"
+          >
+            Ask
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
